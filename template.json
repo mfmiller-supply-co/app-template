@@ -38,7 +38,7 @@
         "api/auth/**/*"
       ],
       "dependencies": {
-        "@auth/core": "^0.37.4"
+        "@auth/core": "^0.41.3"
       }
     },
     "db": {

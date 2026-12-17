@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source "../node_modules/@mfmiller-supply-co/ui/dist";
 @import "tw-animate-css";
 @import "@thesandybridge/themes/css";
 @import "@thesandybridge/ui/source";

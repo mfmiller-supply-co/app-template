@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 3000",
+    "typecheck": "tsc --noEmit",
     "build": "vite build",
+    "verify": "pnpm typecheck && pnpm build",
     "preview": "vite preview",
     "start": "node .output/server/index.mjs"
   },
@@ -15,6 +17,7 @@
     "@fontsource-variable/jetbrains-mono": "^5.2.5",
     "@fontsource/geist-sans": "^5.2.5",
     "@mdx-js/mdx": "^3.1.1",
+    "@mfmiller-supply-co/ui": "^0.1.1",
     "@shikijs/rehype": "^3.23.0",
     "@tailwindcss/vite": "^4.1.18",
     "@tanstack/react-query": "^5.72.1",
